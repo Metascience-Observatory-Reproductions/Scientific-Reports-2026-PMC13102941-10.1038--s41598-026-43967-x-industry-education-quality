@@ -31,11 +31,28 @@ Data availability: "The datasets used and/or analyzed during the current study a
 
 ```python
 import numpy as np
+
+N_ROWS = 642                                      # samples in the Supplementary Dataset
+N_TRAIN = int(0.8 * N_ROWS)                       # 513
 np.random.seed(42)
-draws = np.random.randn(642, 24)                  # row i uses stream positions 24*i .. 24*i+23
-X = draws[:, :23]                                 # I1 ... S7, as drawn
+draws = np.random.randn(N_ROWS, 24)               # row i uses stream positions 24*i .. 24*i+23
+
+# 23 indicator columns, as drawn (draws 0-22 of each row)
+I1, I2, I3 = draws[:, 0], draws[:, 1], draws[:, 2]
+T1, T2, T3, T4 = draws[:, 3], draws[:, 4], draws[:, 5], draws[:, 6]
+C1, C2, C3, C4 = draws[:, 7], draws[:, 8], draws[:, 9], draws[:, 10]
+E1, E2, E3, E4, E5 = draws[:, 11], draws[:, 12], draws[:, 13], draws[:, 14], draws[:, 15]
+S1, S2, S3, S4 = draws[:, 16], draws[:, 17], draws[:, 18], draws[:, 19]
+S5, S6, S7 = draws[:, 20], draws[:, 21], draws[:, 22]
+
+# QualityScore: the row's 24th draw, 0.7 + 0.1 * z, capped at 1
 QualityScore = np.clip(0.7 + 0.1 * draws[:, 23], 0, 1)
-Split = ["Train"] * 513 + ["Validation"] * 129    # 513 = int(0.8 * 642), in file order
+
+# SampleID and Split labels
+SampleID = [f"Sample_{i + 1:03d}" for i in range(N_ROWS)]
+Split = ["Train"] * N_TRAIN + ["Validation"] * (N_ROWS - N_TRAIN)   # file order
+
+print(SampleID[0], Split[0], I1[0], S7[0], QualityScore[0])
 ```
 
 - **Indicators: 14,766 of 14,766 cells.** Every value in `I1`-`S7` is a standard-normal draw, including columns that Table 1 types as integer counts, percentages, graded scores or salaries in yuan.
