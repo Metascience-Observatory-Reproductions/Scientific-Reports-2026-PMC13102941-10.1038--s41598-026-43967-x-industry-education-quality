@@ -11,6 +11,10 @@
 
 Yi Chen and Jing Shi. "A BP neural network model for intelligent quality monitoring of industry-education integration and talent cultivation." *Scientific Reports* 2026; 16: 13175, published 11 March 2026. [doi:10.1038/s41598-026-43967-x](https://doi.org/10.1038/s41598-026-43967-x) · [Europe PMC](https://europepmc.org/article/PMC/PMC13102941).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The Supplementary Information lists "Supplementary Material 1" to "Supplementary Material 4" without descriptions. Material 4 (`41598_2026_43967_MOESM4_ESM.xlsx`, sheet `Supplementary_Dataset`) has 642 rows and 26 columns: `SampleID`, `Split`, the indicators `I1`-`I3`, `T1`-`T4`, `C1`-`C4`, `E1`-`E5`, `S1`-`S7`, and `QualityScore`. `supplementary_dataset.csv` is a transcription of it.
@@ -205,7 +209,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding). "This research was supported by Philosophy and Social Sciences Research Project of Education Department of Hubei Province (Grant No. 22Y173). The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript. This work was supported by the Employment and Education Project of the Ministry of Education “Research and Practice on the Construction of Talent Training System for Human Resource Management Major in Application-Oriented Universities under the Background of Informatization” (No.20230108300). This research was also supported by Educational Teaching Reform Research Project of Hubei Polytechnic University (NO.2025B10)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
